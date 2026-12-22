@@ -11,7 +11,7 @@ stability in phishing URL detection.
   - `RQ2_Behavioral_Faithfulness_Redundancy.ipynb` — feature perturbation, behavioral faithfulness, and feature dependency analysis.
   - `RQ3_Cross_Dataset_Explanation_Stability.ipynb` — cross-dataset explanation stability analysis.
 - `data/README.md` — dataset sources and instructions for preparing the data.
-- `results/` — tables and figures generated for the study.
+- `supplementary/` — tables and figures generated for the study.
 - `requirements.txt` — Python packages required to run the notebooks.
 
 ## Datasets
