@@ -1,0 +1,10 @@
+Top_K,Comparison,Intersection_Size,Union_Size,Overlap_pct,Jaccard_Similarity,Common_Features
+3,SHAP vs LIME,1,5,33.33333333333333,0.2,num_slashes
+3,SHAP vs PFI,3,3,100.0,1.0,"hostname_length, num_slashes, url_length"
+3,LIME vs PFI,1,5,33.33333333333333,0.2,num_slashes
+5,SHAP vs LIME,4,6,80.0,0.6666666666666666,"hostname_length, num_digits, num_slashes, url_length"
+5,SHAP vs PFI,4,6,80.0,0.6666666666666666,"hostname_length, num_digits, num_slashes, url_length"
+5,LIME vs PFI,5,5,100.0,1.0,"hostname_length, num_digits, num_dots, num_slashes, url_length"
+10,SHAP vs LIME,9,11,90.0,0.8181818181818182,"has_at_symbol, has_suspicious_word, hostname_length, num_digits, num_dots, num_slashes, num_subdomains, path_length, url_length"
+10,SHAP vs PFI,8,12,80.0,0.6666666666666666,"has_at_symbol, has_suspicious_word, hostname_length, num_digits, num_dots, num_slashes, num_subdomains, url_length"
+10,LIME vs PFI,8,12,80.0,0.6666666666666666,"has_at_symbol, has_suspicious_word, hostname_length, num_digits, num_dots, num_slashes, num_subdomains, url_length"

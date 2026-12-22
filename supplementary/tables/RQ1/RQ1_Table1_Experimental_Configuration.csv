@@ -1,0 +1,25 @@
+Parameter,Configuration
+Dataset,PhiUSIIL
+Classifier,Baseline SV3
+Base Learners,XGBoost + Random Forest
+Feature Representation,17
+Training-Validation Split,60:40
+Training Samples,127099
+Validation Samples,84734
+Primary Evaluation Samples,1000
+Sampling,Nested stratified sampling
+Sample Sizes,"[250, 500, 1000, 2000]"
+Primary Random Seed,42
+Additional Seed Analysis,"[42, 123, 2026]"
+SHAP Background Samples,100
+LIME Perturbations,5000
+LIME Explained Features,17
+PFI Repetitions,30
+Primary PFI Metric,Phishing F1-score
+Additional PFI Metrics,MCC and Recall
+Top-K Values,"[3, 5, 10]"
+Support Thresholds,"[1, 2, 3]"
+Bootstrap Repetitions,1000
+Significance Level,0.05
+Multiple Testing Correction,Holm
+Model Retraining,No

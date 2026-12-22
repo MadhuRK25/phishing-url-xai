@@ -1,0 +1,3 @@
+Model,Samples,Original_Max_Evals,Increased_Max_Evals,Spearman_Rho,Kendall_Tau_b,Top5_Jaccard,Mean_Absolute_Attribution_Difference,Original_Top5,Increased_Budget_Top5
+Random Forest,250,350,1050,1.0,0.9999999999999999,1.0,0.00346946422304692,"hostname_length, num_digits, num_slashes, path_length, url_length","hostname_length, num_digits, num_slashes, path_length, url_length"
+SV3 Ensemble,250,350,1050,1.0,0.9999999999999999,1.0,0.0017347321115234605,"hostname_length, num_digits, num_slashes, path_length, url_length","hostname_length, num_digits, num_slashes, path_length, url_length"

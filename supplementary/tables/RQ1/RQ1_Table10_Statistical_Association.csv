@@ -1,0 +1,7 @@
+Comparison,Statistical_Test,Number_of_Features,Correlation_Coefficient,Conventional_P_Value,Permutation_P_Value,Holm_Adjusted_P_Value,Direction,Significant_After_Holm,Statistical_Decision
+SHAP vs LIME,Spearman,17,0.752450980392157,0.0004921108243565303,0.00072,0.0034000000000000002,Positive,True,Reject reference null
+SHAP vs LIME,Kendall,17,0.5588235294117646,0.0012750331727878694,0.00132,0.0034000000000000002,Positive,True,Reject reference null
+SHAP vs PFI,Spearman,17,0.7191998486912027,0.0011383482760741496,0.00144,0.0034000000000000002,Positive,True,Reject reference null
+SHAP vs PFI,Kendall,17,0.6173949065130317,0.0012441564037687335,0.00068,0.0034000000000000002,Positive,True,Reject reference null
+LIME vs PFI,Spearman,17,0.7935083201426921,0.0001437586395747638,0.00032,0.0019200000000000003,Positive,True,Reject reference null
+LIME vs PFI,Kendall,17,0.6173949065130317,0.0012441564037687335,0.00072,0.0034000000000000002,Positive,True,Reject reference null

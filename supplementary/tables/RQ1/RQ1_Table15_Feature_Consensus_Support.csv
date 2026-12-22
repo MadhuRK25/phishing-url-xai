@@ -1,0 +1,52 @@
+Top_K,Feature,SHAP,LIME,PFI,Support_Count,Support_pct,Supporting_Methods,Majority_Top5_Bootstrap_pct,Strict_Top5_Bootstrap_pct
+3,num_slashes,1,1,1,3,100.0,"SHAP, LIME, PFI",,
+3,hostname_length,1,0,1,2,66.66666666666666,"SHAP, PFI",,
+3,url_length,1,0,1,2,66.66666666666666,"SHAP, PFI",,
+3,num_digits,0,1,0,1,33.33333333333333,LIME,,
+3,num_dots,0,1,0,1,33.33333333333333,LIME,,
+3,has_at_symbol,0,0,0,0,0.0,,,
+3,has_suspicious_word,0,0,0,0,0.0,,,
+3,num_ampersands,0,0,0,0,0.0,,,
+3,num_equal,0,0,0,0,0.0,,,
+3,num_hyphens,0,0,0,0,0.0,,,
+3,num_percent_encoded,0,0,0,0,0.0,,,
+3,num_query_params,0,0,0,0,0.0,,,
+3,num_question_marks,0,0,0,0,0.0,,,
+3,num_subdomains,0,0,0,0,0.0,,,
+3,num_underscores,0,0,0,0,0.0,,,
+3,path_length,0,0,0,0,0.0,,,
+3,uses_ip_address,0,0,0,0,0.0,,,
+5,hostname_length,1,1,1,3,100.0,"SHAP, LIME, PFI",100.0,100.0
+5,num_digits,1,1,1,3,100.0,"SHAP, LIME, PFI",100.0,100.0
+5,num_slashes,1,1,1,3,100.0,"SHAP, LIME, PFI",100.0,100.0
+5,url_length,1,1,1,3,100.0,"SHAP, LIME, PFI",100.0,76.7
+5,num_dots,0,1,1,2,66.66666666666666,"LIME, PFI",100.0,0.0
+5,path_length,1,0,0,1,33.33333333333333,SHAP,23.3,0.0
+5,has_at_symbol,0,0,0,0,0.0,,0.0,0.0
+5,has_suspicious_word,0,0,0,0,0.0,,0.0,0.0
+5,num_ampersands,0,0,0,0,0.0,,0.0,0.0
+5,num_equal,0,0,0,0,0.0,,0.0,0.0
+5,num_hyphens,0,0,0,0,0.0,,0.0,0.0
+5,num_percent_encoded,0,0,0,0,0.0,,0.0,0.0
+5,num_query_params,0,0,0,0,0.0,,0.0,0.0
+5,num_question_marks,0,0,0,0,0.0,,0.0,0.0
+5,num_subdomains,0,0,0,0,0.0,,0.0,0.0
+5,num_underscores,0,0,0,0,0.0,,0.0,0.0
+5,uses_ip_address,0,0,0,0,0.0,,0.0,0.0
+10,has_at_symbol,1,1,1,3,100.0,"SHAP, LIME, PFI",,
+10,has_suspicious_word,1,1,1,3,100.0,"SHAP, LIME, PFI",,
+10,hostname_length,1,1,1,3,100.0,"SHAP, LIME, PFI",,
+10,num_digits,1,1,1,3,100.0,"SHAP, LIME, PFI",,
+10,num_dots,1,1,1,3,100.0,"SHAP, LIME, PFI",,
+10,num_slashes,1,1,1,3,100.0,"SHAP, LIME, PFI",,
+10,num_subdomains,1,1,1,3,100.0,"SHAP, LIME, PFI",,
+10,url_length,1,1,1,3,100.0,"SHAP, LIME, PFI",,
+10,path_length,1,1,0,2,66.66666666666666,"SHAP, LIME",,
+10,num_ampersands,0,0,1,1,33.33333333333333,PFI,,
+10,num_equal,0,0,1,1,33.33333333333333,PFI,,
+10,num_hyphens,1,0,0,1,33.33333333333333,SHAP,,
+10,uses_ip_address,0,1,0,1,33.33333333333333,LIME,,
+10,num_percent_encoded,0,0,0,0,0.0,,,
+10,num_query_params,0,0,0,0,0.0,,,
+10,num_question_marks,0,0,0,0,0.0,,,
+10,num_underscores,0,0,0,0,0.0,,,

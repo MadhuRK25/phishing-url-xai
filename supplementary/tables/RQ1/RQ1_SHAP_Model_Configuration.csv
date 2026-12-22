@@ -1,0 +1,7 @@
+Component,Configuration
+Preprocessing,StandardScaler
+Base Learner 1,XGBClassifier
+Base Learner 2,RandomForestClassifier
+Voting,Equal-weight soft voting
+Explained Class,Phishing
+Output Space,Probability

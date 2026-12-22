@@ -1,0 +1,30 @@
+Parameter,Configuration
+Research_Question,RQ1
+Phase,RQ1-1C
+Explanation_Method,LIME Tabular
+Model,Baseline SV3
+LIME_Version,0.2.0.1
+Training_Reference_Samples,127099
+Total_Evaluation_Samples,2000
+Primary_Evaluation_Samples,1000
+Number_of_Features,17
+Explained_Features,"['url_length', 'num_dots', 'num_digits', 'has_at_symbol', 'num_hyphens', 'num_slashes', 'num_question_marks', 'num_equal', 'num_underscores', 'num_ampersands', 'hostname_length', 'num_subdomains', 'uses_ip_address', 'path_length', 'num_query_params', 'num_percent_encoded', 'has_suspicious_word']"
+Explained_Class,Phishing
+Explained_Class_Label,0
+Probability_Column,0
+Discretizer,quartile
+Categorical_Features,"['has_at_symbol', 'uses_ip_address', 'has_suspicious_word']"
+Neighborhood_Samples,5000
+Feature_Selection,none
+Kernel_Width,3.092329219213245
+Distance_Metric,Euclidean
+Surrogate_Model,Ridge Regression
+Ridge_Alpha,1.0
+Random_Seed,42
+Sample_Seed_Strategy,"SeedSequence(experiment_seed, sample_id)"
+Global_Importance,Mean Absolute LIME Coefficient
+Fidelity_Metrics,"['Local Weighted R-squared', 'Absolute Prediction Error']"
+Top_K_Values,"[3, 5, 10]"
+Low_Fidelity_Filtering,False
+Model_Retraining,False
+Computation_Time_sec,132.2870040209964

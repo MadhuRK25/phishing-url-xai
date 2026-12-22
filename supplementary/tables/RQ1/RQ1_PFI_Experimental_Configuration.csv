@@ -1,0 +1,26 @@
+Parameter,Configuration
+Research_Question,RQ1
+Phase,RQ1-1D
+Explanation_Method,Permutation Feature Importance
+Model,Baseline SV3
+Scikit_Learn_Version,1.9.0
+Evaluation_Samples,1000
+Number_of_Features,17
+Features,"['url_length', 'num_dots', 'num_digits', 'has_at_symbol', 'num_hyphens', 'num_slashes', 'num_question_marks', 'num_equal', 'num_underscores', 'num_ampersands', 'hostname_length', 'num_subdomains', 'uses_ip_address', 'path_length', 'num_query_params', 'num_percent_encoded', 'has_suspicious_word']"
+Positive_Class,Phishing
+Positive_Class_Label,0
+Primary_Metric,F1
+Additional_Metrics,"['MCC', 'Recall']"
+Permutation_Repetitions,30
+Random_Seed,42
+Permutation_Strategy,Marginal column-wise permutation across evaluation rows
+Shared_Permutation_Indices,True
+Global_Importance,Mean baseline minus permuted performance
+Uncertainty_Plot,Mean plus or minus sample standard deviation
+Ranking_Method,Descending signed mean F1 reduction with average ties
+TopK_Tie_Breaker,Alphabetical feature order
+Negative_Importance_Retained,True
+Top_K_Values,"[3, 5, 10]"
+Saved_Permuted_Predictions,True
+Model_Retraining,False
+Computation_Time_sec,27.314434135332704

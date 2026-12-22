@@ -1,0 +1,4 @@
+Model,Samples,Mean_Absolute_Error,Maximum_Absolute_Error,Within_Tolerance_pct,Verification
+XGBoost,2000,2.3700257311298766e-08,1.3004484866740995e-07,100.0,Passed
+Random Forest,2000,5.821612723139191e-17,2.1094237467877974e-15,100.0,Passed
+SV3 Ensemble,2000,1.1850128662332622e-08,6.50224255549503e-08,100.0,Passed

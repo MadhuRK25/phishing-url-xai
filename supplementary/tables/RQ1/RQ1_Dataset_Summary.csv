@@ -1,0 +1,3 @@
+Partition,Total_Samples,Phishing,Legitimate,Number_of_Features
+Training,127099,54280,72819,17
+Validation,84734,36188,48546,17
