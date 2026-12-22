@@ -1,0 +1,3 @@
+Sample,Total,Phishing,Legitimate,Seen_Domain,Unseen_Domain,Seen_Vector,Unseen_Vector,Both_Unseen,Unique_Domains,RQ1_Sample_Overlap,Normalized_Train_Matches
+Primary_1000,1000,427,573,267,733,909,91,22,868,0,0
+Sensitivity_2000,2000,854,1146,534,1466,1811,189,52,1698,0,0

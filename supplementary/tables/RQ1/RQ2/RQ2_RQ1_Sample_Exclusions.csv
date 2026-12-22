@@ -1,0 +1,7 @@
+Experiment,Samples,Cumulative_Unique_Excluded
+RQ1_SHAP_All2000_Seed42,2000,2000
+RQ1_LIME_All2000_Seed42,2000,2000
+RQ1_PFI_All1000_Seed42,1000,2000
+RQ1_Sensitivity_N1000_Seed123,1000,2974
+RQ1_Sensitivity_N1000_Seed2026,1000,3942
+LIME_Fidelity_Tuning,100,4041

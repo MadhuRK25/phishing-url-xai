@@ -1,0 +1,8 @@
+Metric,Value
+Training Samples,127099.0
+Validation Samples,84734.0
+Number of Features,17.0
+Validation Accuracy (%),99.55389808105365
+Validation F1,0.9947588807853359
+Validation MCC,0.9908945319573583
+Validation Errors,378.0

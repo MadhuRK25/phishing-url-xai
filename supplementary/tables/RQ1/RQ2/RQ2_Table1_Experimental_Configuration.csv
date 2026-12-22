@@ -1,0 +1,18 @@
+Parameter,Configuration
+Model,SV3 (XGB + RF)
+Training Samples,127099
+Validation Samples,84734
+Primary Evaluation Sample,1000
+Sensitivity Sample,2000
+Number of Features,17
+Primary Top-K,5
+Strict Consensus Features,4
+Majority Consensus Features,5
+Union Features,6
+Unsupported Features,11
+Perturbation Repetitions,30
+Bootstrap Repetitions,1000
+Random Seed,2027
+Significance Level,0.05
+Reference Distribution,Training data only
+Model Retraining,No
