@@ -1,4 +1,4 @@
-Python packges required for the work
+Python packges required for the work:
 numpy
 pandas
 joblib
