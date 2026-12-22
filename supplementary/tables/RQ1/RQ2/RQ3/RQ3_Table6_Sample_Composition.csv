@@ -1,0 +1,5 @@
+Sample,Samples,Phishing,Legitimate,Unique_Domains,Seen_Domain,Unseen_Domain,Seen_Vector,Unseen_Vector
+PhiUSIIL_XAI,500,214,286,500,0,500,457,43
+PhiUSIIL_Faithfulness,500,214,286,500,0,500,470,30
+Buber_XAI,500,214,286,495,0,500,20,480
+Buber_Faithfulness,500,214,286,499,0,500,13,487

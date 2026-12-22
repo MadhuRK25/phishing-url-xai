@@ -1,0 +1,7 @@
+Stage,Samples,Phishing,Legitimate,Removed_From_Previous
+Exact_Deduplicated,51499,22967,28532,0
+Valid_Domain_Identifiers,51462,22930,28532,37
+Normalized_Conflicts_Removed,51462,22930,28532,0
+Normalized_Deduplicated,51462,22930,28532,0
+Cross_Dataset_URL_Disjoint,51461,22930,28531,1
+Cross_Dataset_Domain_Disjoint,43729,21358,22371,7732

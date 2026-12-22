@@ -1,0 +1,7 @@
+Source_Partition,Overlap_Type,External_Samples,Matched_Rows,Matched_pct,Matched_Phishing,Matched_Legitimate
+Training,Exact_URL,51499,1,0.001941785277384027,0,1
+Training,Normalized_URL,51499,1,0.001941785277384027,0,1
+Training,Domain,51499,4692,9.110856521485854,1284,3408
+Complete_PhiUSIIL,Exact_URL,51499,1,0.001941785277384027,0,1
+Complete_PhiUSIIL,Normalized_URL,51499,1,0.001941785277384027,0,1
+Complete_PhiUSIIL,Domain,51499,7733,15.01582555001068,1572,6161
